@@ -1,0 +1,18 @@
+USTORE v1 — FIRST REBRANDED BUILD
+
+Основа: предоставленный пользователем LUMTRIX_MARKET_v014.zip.
+
+В этой сборке:
+- видимый бренд заменён на USTORE;
+- добавлены SVG знак и wordmark USTORE;
+- главная Mini App сфокусирована на Telegram NFT Gifts;
+- сохранены категории TON, Stars и Premium;
+- обновлена тёмная фиолетово-синяя неоновая визуальная система;
+- сохранены существующие Python API, SQLite layer, Telegram auth, escrow/deal handlers и тесты;
+- добавлены START_USTORE.bat / START_USTORE.ps1;
+- добавлен USTORE_SCOPE_RU.md с фактическим статусом и ограничениями.
+
+Важно:
+- `.private`, токены, база данных, ключи туннеля и персональные данные не включены.
+- Это первый этап ребрендинга существующей v014, а не утверждение о готовой production-интеграции NFT transfer, TON checkout, Telegram Stars или Premium delivery.
+- Смотри USTORE_SCOPE_RU.md.
